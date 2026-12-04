@@ -69,6 +69,7 @@ Online-Food-Ordering/
 
 Go to `http://127.0.0.1:8000/admin/` and log in with the superuser account to add restaurants, menu items and products.
 
+
 ## Author
 
 Praveen K – Bangalore
